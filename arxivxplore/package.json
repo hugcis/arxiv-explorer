@@ -13,5 +13,33 @@
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3",
+    "node-forge": "1.4.4",
+    "cross-spawn": "7.1.1",
+    "css-what": "8.1.0",
+    "glob": "14.0.6",
+    "terser": "5.51.4"
+  },
+  "resolutions": {
+    "websocket-driver": "0.8.3",
+    "node-forge": "1.4.4",
+    "cross-spawn": "7.1.1",
+    "css-what": "8.1.0",
+    "glob": "14.0.6",
+    "terser": "5.51.4"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }
