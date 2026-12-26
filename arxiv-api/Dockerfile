@@ -10,5 +10,5 @@ RUN \
 RUN python3 -c "import Cython; print(Cython.__version__)"
 
 RUN pip3 install -r requirements.txt
-RUN python -m nltk.downloader stopwords
+RUN python -m nltk.downloader stopwords punkt_tab
 ADD . /app/
